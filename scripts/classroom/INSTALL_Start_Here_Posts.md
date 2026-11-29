@@ -9,10 +9,13 @@ Each complete unit with a Unit Check-in also gets a post for the end of the unit
 
 Both kinds of post link to the NEO Maths results service.
 
-**Mathematics | Foundation | Master** (13 new posts)
+**Mathematics | Foundation | Master** (18 new posts)
 
 | Unit | Start here | Unit Check-in |
 |---|---|---|
+| Accuracy, Powers and Scale | The Science Museum | (shared with Pythagorean Theorem, below) |
+| Pythagorean Theorem | The Science Museum | Return to the Science Museum |
+| 2D and 3D Shapes | The Packaging Factory | Return to the Packaging Factory |
 | Quadratics | The Skate Park | Return to the Skate Park |
 | Constructions, Loci and Bearings | The Surveyor’s Camp | Return to the Surveyor’s Camp |
 | Inequalities | The Walled Garden | Return to the Walled Garden |
@@ -22,10 +25,12 @@ Both kinds of post link to the NEO Maths results service.
 | Angles | The Architect's Studio | (to come) |
 | Perimeter and Area | The Architect's Studio | (to come) |
 
-**Mathematics | Intermediate | Master** (12 new posts)
+**Mathematics | Intermediate | Master** (16 new posts)
 
 | Unit | Start here | Unit Check-in |
 |---|---|---|
+| Straight Lines and Connected Representations | The Cable Car Station | Return to the Cable Car Station |
+| Introduction to Trigonometry | The Climbing Centre | Return to the Climbing Centre |
 | Equations, Inequalities and Simultaneous Relationships | The Railway Junction | Return to the Railway Junction |
 | Circle Theorems | The Clock Tower | Return to the Clock Tower |
 | Number Systems and Calculator Judgement | The Observatory | Return to the Observatory |
@@ -39,9 +44,9 @@ Nothing else changes. Every existing lesson post stays exactly as it is, and the
 1. Go to **script.google.com**, signed in as **kirstin.stevens@nudgeeducation.online**, and open the project **NEO Maths Classroom sync**.
 2. Open the new version of the script in another tab: https://raw.githubusercontent.com/nudgeeducation/neo-maths/main/scripts/classroom/classroom_sync.gs and copy all of it (⌘A, then ⌘C).
 3. Back in the project, click the code file, select all of it (⌘A), paste the new version (⌘V) and save (⌘S).
-4. **Check first.** In the function menu at the top, choose **previewSync** and click **Run**. Nothing is posted. The Execution log should show fourteen lines beginning "Start here" and eleven beginning "Unit Check-in", each under its unit.
-5. **Install.** Choose **syncClassroom** and click **Run**. The log should report "created":13 for the Foundation course and "created":12 for the Intermediate course, with every other post "unchanged".
-6. **Move the check-ins to the end.** Open each master course in Classroom › Classwork. Classroom puts new posts near the top, so each "Unit Check-in" post sits just below "Start here". Drag each of the eleven check-in posts down to the bottom of its topic, below the last lesson. This only needs doing once.
+4. **Check first.** In the function menu at the top, choose **previewSync** and click **Run**. Nothing is posted. The Execution log should show nineteen lines beginning "Start here" and fifteen beginning "Unit Check-in", each under its unit.
+5. **Install.** Choose **syncClassroom** and click **Run**. The log should report "created":18 for the Foundation course and "created":16 for the Intermediate course, with every other post "unchanged".
+6. **Move the check-ins to the end.** Open each master course in Classroom › Classwork. Classroom puts new posts near the top, so each "Unit Check-in" post sits just below "Start here". Drag each of the fifteen check-in posts down to the bottom of its topic, below the last lesson. This only needs doing once.
 
 ## Good to know
 - From now on, running **syncClassroom** adds the posts automatically whenever a new unit gets a diagnostic or a check-in. A check-in is only posted once every lesson in its unit is live.

@@ -42,7 +42,11 @@ const CONFIG = {
     'clocktower': { file: 'ClockTower', title: 'The Clock Tower · Circle Theorems', short: 'The Clock Tower' },
     'railwayjunction': { file: 'RailwayJunction', title: 'The Railway Junction · Equations, Inequalities and Simultaneous Relationships', short: 'The Railway Junction' },
     'skatepark': { file: 'SkatePark', title: 'The Skate Park · Quadratics', short: 'The Skate Park' },
-    'surveyorscamp': { file: 'SurveyorsCamp', title: 'The Surveyor\u2019s Camp · Constructions, Loci and Bearings', short: 'The Surveyor\u2019s Camp' }
+    'surveyorscamp': { file: 'SurveyorsCamp', title: 'The Surveyor\u2019s Camp · Constructions, Loci and Bearings', short: 'The Surveyor\u2019s Camp' },
+    'cablecar': { file: 'CableCar', title: 'The Cable Car Station · Straight Lines and Connected Representations', short: 'The Cable Car Station' },
+    'climbingcentre': { file: 'ClimbingCentre', title: 'The Climbing Centre · Introduction to Trigonometry', short: 'The Climbing Centre' },
+    'packagingfactory': { file: 'PackagingFactory', title: 'The Packaging Factory · 2D and 3D Shapes', short: 'The Packaging Factory' },
+    'sciencemuseum': { file: 'ScienceMuseum', title: 'The Science Museum · Accuracy, Powers and Scale, and Pythagorean Theorem', short: 'The Science Museum' }
   },
   // One entry per Unit Check-in. unitId must be the same as the unit's diagnostic, so "Start" can be read from it.
   CHECKINS: {
@@ -56,7 +60,11 @@ const CONFIG = {
     'return-clocktower': { file: 'ClockTowerReturn', title: 'Return to the Clock Tower · Circle Theorems', short: 'Return to the Clock Tower', unitId: 'y10-circle-theorems' },
     'return-railwayjunction': { file: 'RailwayJunctionReturn', title: 'Return to the Railway Junction · Equations, Inequalities and Simultaneous Relationships', short: 'Return to the Railway Junction', unitId: 'y10-equations-inequalities-simultaneous' },
     'return-skatepark': { file: 'SkateParkReturn', title: 'Return to the Skate Park · Quadratics', short: 'Return to the Skate Park', unitId: 'y9-quadratics' },
-    'return-surveyorscamp': { file: 'SurveyorsCampReturn', title: 'Return to the Surveyor\u2019s Camp · Constructions, Loci and Bearings', short: 'Return to the Surveyor\u2019s Camp', unitId: 'y9-constructions-loci-bearings' }
+    'return-surveyorscamp': { file: 'SurveyorsCampReturn', title: 'Return to the Surveyor\u2019s Camp · Constructions, Loci and Bearings', short: 'Return to the Surveyor\u2019s Camp', unitId: 'y9-constructions-loci-bearings' },
+    'return-cablecar': { file: 'CableCarReturn', title: 'Return to the Cable Car Station · Straight Lines and Connected Representations', short: 'Return to the Cable Car Station', unitId: 'y10-straight-lines' },
+    'return-climbingcentre': { file: 'ClimbingCentreReturn', title: 'Return to the Climbing Centre · Introduction to Trigonometry', short: 'Return to the Climbing Centre', unitId: 'y10-trigonometry' },
+    'return-packagingfactory': { file: 'PackagingFactoryReturn', title: 'Return to the Packaging Factory · 2D and 3D Shapes', short: 'Return to the Packaging Factory', unitId: 'y9-2d-3d-shapes' },
+    'return-sciencemuseum': { file: 'ScienceMuseumReturn', title: 'Return to the Science Museum · Accuracy, Powers and Scale, and Pythagorean Theorem', short: 'Return to the Science Museum', unitId: 'y9-accuracy-powers-pythagoras' }
   }
 };
 

@@ -9,6 +9,10 @@
       "stage": "Foundations",
       "strand": "Number",
       "source": "vault/02_Foundations/Accuracy, Powers and Scale",
+      "diagnostic": {
+        "id": "sciencemuseum",
+        "title": "The Science Museum"
+      },
       "lessons": [
         {
           "id": "aps-01-rounding-to-significant-figures",
@@ -58,6 +62,14 @@
       "stage": "Foundations",
       "strand": "Geometry",
       "source": "vault/02_Foundations/01_Lessons/Pythagorean_Theorem",
+      "diagnostic": {
+        "id": "sciencemuseum",
+        "title": "The Science Museum"
+      },
+      "checkin": {
+        "id": "return-sciencemuseum",
+        "title": "Return to the Science Museum"
+      },
       "lessons": [
         {
           "id": "pyth-01-right-triangles-and-hidden-squares",
@@ -99,6 +111,14 @@
       "stage": "Foundations",
       "strand": "Geometry",
       "source": "vault/02_Foundations/01_Lessons/2D_and_3D_Shapes",
+      "diagnostic": {
+        "id": "packagingfactory",
+        "title": "The Packaging Factory"
+      },
+      "checkin": {
+        "id": "return-packagingfactory",
+        "title": "Return to the Packaging Factory"
+      },
       "lessons": [
         {
           "id": "shapes-01-analysing-properties",
@@ -720,6 +740,14 @@
       "stage": "Intermediate",
       "strand": "Algebra",
       "source": "vault/03_Intermediate/01_Lessons/Straight_Lines",
+      "diagnostic": {
+        "id": "cablecar",
+        "title": "The Cable Car Station"
+      },
+      "checkin": {
+        "id": "return-cablecar",
+        "title": "Return to the Cable Car Station"
+      },
       "lessons": [
         {
           "id": "straight-lines-01-a-line-as-a-relationship",
@@ -809,6 +837,14 @@
       "stage": "Intermediate",
       "strand": "Geometry",
       "source": "vault/03_Intermediate/01_Lessons/Introduction_to_Trigonometry",
+      "diagnostic": {
+        "id": "climbingcentre",
+        "title": "The Climbing Centre"
+      },
+      "checkin": {
+        "id": "return-climbingcentre",
+        "title": "Return to the Climbing Centre"
+      },
       "lessons": [
         {
           "id": "trigonometry-01-the-constant-ratio",

@@ -51,6 +51,10 @@ Add these endings to the Web app URL:
 | `?page=railwayjunction` | The Railway Junction diagnostic (Year 10, Equations, Inequalities and Simultaneous Relationships) |
 | `?page=skatepark` | The Skate Park diagnostic (Year 9, Quadratics) |
 | `?page=surveyorscamp` | The Surveyor's Camp diagnostic (Year 9, Constructions, Loci and Bearings) |
+| `?page=cablecar` | The Cable Car Station diagnostic (Year 10, Straight Lines) |
+| `?page=climbingcentre` | The Climbing Centre diagnostic (Year 10, Trigonometry) |
+| `?page=packagingfactory` | The Packaging Factory diagnostic (Year 9, 2D and 3D Shapes) |
+| `?page=sciencemuseum` | The Science Museum diagnostic (Year 9, Accuracy, Powers and Scale, and Pythagorean Theorem) |
 | `?page=passport` | The learner passport: the signed-in person's own record |
 | `?page=educator` | The educator dashboard (Staff tab only) |
 | `?page=return-…` | A Unit Check-in (for example `?page=return-observatory`) |
