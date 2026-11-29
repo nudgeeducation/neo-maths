@@ -691,7 +691,7 @@ def inject_progress(html: str, lesson_id: str, depth: int) -> str:
 # Units whose diagnostic expedition gives a field kit (GreenPrint v2.4). Their lessons get a "Field kit"
 # button; lesson n of the unit opens with tool n first. Data files: docs/assets/fieldkits/<unit-id>.js,
 # made by scripts/fieldkits/make_fieldkits.js. Add a unit here when its expedition is built.
-FIELDKIT_UNITS = {"inequalities", "formulae-rearranging", "number-systems", "algebraic-expressions", "place-value", "angles", "perimeter-area", "percentages-ratio-growth-bounds", "sets-and-venn-diagrams", "transformations-similarity-and-scale"}
+FIELDKIT_UNITS = {"inequalities", "formulae-rearranging", "number-systems", "algebraic-expressions", "place-value", "angles", "perimeter-area", "percentages-ratio-growth-bounds", "sets-and-venn-diagrams", "transformations-similarity-and-scale", "circle-theorems", "equations-inequalities-simultaneous", "quadratics", "constructions-loci-bearings"}
 
 
 # Return to the exact place: every link to the Geometry Studio carries this lesson's address (so the Studio

@@ -38,7 +38,11 @@ const CONFIG = {
     'studio': { file: 'Studio', title: 'The Architect\u2019s Studio · Angles and Area', short: 'The Architect\u2019s Studio' },
     'markethall': { file: 'MarketHall', title: 'The Market Hall · Percentages, Ratio, Growth and Bounds', short: 'The Market Hall' },
     'sortingoffice': { file: 'SortingOffice', title: 'The Sorting Office · Sets and Venn Diagrams', short: 'The Sorting Office' },
-    'animationstudio': { file: 'AnimationStudio', title: 'The Animation Studio · Transformations, Similarity and Scale', short: 'The Animation Studio' }
+    'animationstudio': { file: 'AnimationStudio', title: 'The Animation Studio · Transformations, Similarity and Scale', short: 'The Animation Studio' },
+    'clocktower': { file: 'ClockTower', title: 'The Clock Tower · Circle Theorems', short: 'The Clock Tower' },
+    'railwayjunction': { file: 'RailwayJunction', title: 'The Railway Junction · Equations, Inequalities and Simultaneous Relationships', short: 'The Railway Junction' },
+    'skatepark': { file: 'SkatePark', title: 'The Skate Park · Quadratics', short: 'The Skate Park' },
+    'surveyorscamp': { file: 'SurveyorsCamp', title: 'The Surveyor\u2019s Camp · Constructions, Loci and Bearings', short: 'The Surveyor\u2019s Camp' }
   },
   // One entry per Unit Check-in. unitId must be the same as the unit's diagnostic, so "Start" can be read from it.
   CHECKINS: {
@@ -48,7 +52,11 @@ const CONFIG = {
     'return-lighthouse': { file: 'LighthouseReturn', title: 'Return to the Lighthouse · Algebraic Expressions', short: 'Return to the Lighthouse', unitId: 'y10-algebraic-expressions' },
     'return-markethall': { file: 'MarketHallReturn', title: 'Return to the Market Hall · Percentages, Ratio, Growth and Bounds', short: 'Return to the Market Hall', unitId: 'y10-percentages-ratio-growth-bounds' },
     'return-sortingoffice': { file: 'SortingOfficeReturn', title: 'Return to the Sorting Office · Sets and Venn Diagrams', short: 'Return to the Sorting Office', unitId: 'y10-sets-and-venn-diagrams' },
-    'return-animationstudio': { file: 'AnimationStudioReturn', title: 'Return to the Animation Studio · Transformations, Similarity and Scale', short: 'Return to the Animation Studio', unitId: 'y9-transformations-similarity-scale' }
+    'return-animationstudio': { file: 'AnimationStudioReturn', title: 'Return to the Animation Studio · Transformations, Similarity and Scale', short: 'Return to the Animation Studio', unitId: 'y9-transformations-similarity-scale' },
+    'return-clocktower': { file: 'ClockTowerReturn', title: 'Return to the Clock Tower · Circle Theorems', short: 'Return to the Clock Tower', unitId: 'y10-circle-theorems' },
+    'return-railwayjunction': { file: 'RailwayJunctionReturn', title: 'Return to the Railway Junction · Equations, Inequalities and Simultaneous Relationships', short: 'Return to the Railway Junction', unitId: 'y10-equations-inequalities-simultaneous' },
+    'return-skatepark': { file: 'SkateParkReturn', title: 'Return to the Skate Park · Quadratics', short: 'Return to the Skate Park', unitId: 'y9-quadratics' },
+    'return-surveyorscamp': { file: 'SurveyorsCampReturn', title: 'Return to the Surveyor\u2019s Camp · Constructions, Loci and Bearings', short: 'Return to the Surveyor\u2019s Camp', unitId: 'y9-constructions-loci-bearings' }
   }
 };
 

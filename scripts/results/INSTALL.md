@@ -47,6 +47,10 @@ Add these endings to the Web app URL:
 | `?page=observatory` | The Observatory diagnostic (Year 10, Number Systems) |
 | `?page=garden` | The Walled Garden diagnostic (Year 9, Inequalities) |
 | `?page=workshop` | The Inventor's Workshop diagnostic (Year 9, Formulae and Rearranging) |
+| `?page=clocktower` | The Clock Tower diagnostic (Year 10, Circle Theorems) |
+| `?page=railwayjunction` | The Railway Junction diagnostic (Year 10, Equations, Inequalities and Simultaneous Relationships) |
+| `?page=skatepark` | The Skate Park diagnostic (Year 9, Quadratics) |
+| `?page=surveyorscamp` | The Surveyor's Camp diagnostic (Year 9, Constructions, Loci and Bearings) |
 | `?page=passport` | The learner passport: the signed-in person's own record |
 | `?page=educator` | The educator dashboard (Staff tab only) |
 | `?page=return-…` | A Unit Check-in (for example `?page=return-observatory`) |

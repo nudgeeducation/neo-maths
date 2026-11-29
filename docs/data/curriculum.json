@@ -188,6 +188,14 @@
       "stage": "Foundations",
       "strand": "Algebra",
       "source": "vault/02_Foundations/01_Lessons/Quadratics",
+      "diagnostic": {
+        "id": "skatepark",
+        "title": "The Skate Park"
+      },
+      "checkin": {
+        "id": "return-skatepark",
+        "title": "Return to the Skate Park"
+      },
       "lessons": [
         {
           "id": "quad-01-growing-patterns",
@@ -261,6 +269,14 @@
       "stage": "Foundations",
       "strand": "Geometry",
       "source": "vault/02_Foundations/01_Lessons/Constructions",
+      "diagnostic": {
+        "id": "surveyorscamp",
+        "title": "The Surveyor’s Camp"
+      },
+      "checkin": {
+        "id": "return-surveyorscamp",
+        "title": "Return to the Surveyor’s Camp"
+      },
       "lessons": [
         {
           "id": "constructions-01-the-compass-and-the-circle",
@@ -866,6 +882,14 @@
       "stage": "Intermediate",
       "strand": "Algebra",
       "source": "vault/03_Intermediate/01_Lessons/Equations_Inequalities_Simultaneous",
+      "diagnostic": {
+        "id": "railwayjunction",
+        "title": "The Railway Junction"
+      },
+      "checkin": {
+        "id": "return-railwayjunction",
+        "title": "Return to the Railway Junction"
+      },
       "lessons": [
         {
           "id": "equations-01-keeping-the-balance",
@@ -963,6 +987,14 @@
       "stage": "Intermediate",
       "strand": "Geometry",
       "source": "vault/03_Intermediate/01_Lessons/Circle_Theorems",
+      "diagnostic": {
+        "id": "clocktower",
+        "title": "The Clock Tower"
+      },
+      "checkin": {
+        "id": "return-clocktower",
+        "title": "Return to the Clock Tower"
+      },
       "lessons": [
         {
           "id": "circle-theorems-01-the-circle-and-its-parts",
