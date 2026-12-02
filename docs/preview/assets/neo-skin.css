@@ -1,0 +1,87 @@
+/* NEO Maths skin, following the Nudge Design System (https://nudgeeducation.github.io/neo-architecture/).
+   Colours, type, spacing and radii come from the system's tokens.css, linked before this file, so a new
+   identity there reaches this site without a rebuild. The header and footer use the system's SiteHeader and
+   SiteFooter patterns (nd- classes, rules copied from its bundle.css, scoped so they never restyle a lesson).
+   The lesson layer below only re-dresses the shared lesson shell; activities keep their own colours. */
+
+/* ---------- Skip link ---------- */
+.neo-skip { position: absolute; left: -9999px; top: 0.5rem; z-index: 10000; background: var(--surface-2); color: var(--link); padding: 0.5rem 0.9rem; border-radius: var(--radius-sm); font: 600 0.95rem/1.4 var(--font-body); }
+.neo-skip:focus { left: 0.75rem; outline: 3px solid var(--focus); outline-offset: 3px; }
+
+/* ---------- SiteHeader ---------- */
+.nd-header, .nd-header *, .nd-footer, .nd-footer *, .neo-crumbbar, .neo-crumbbar * { box-sizing: border-box; }
+.nd-header { background: var(--panel); color: var(--panel-text); border-bottom: 4px solid var(--teal); font-family: var(--font-body); margin: 0; }
+.nd-header-bar { max-width: var(--wrap); margin: 0 auto; padding: 0.7rem var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+.nd-mark { display: inline-flex; align-items: baseline; gap: 0.6rem; color: var(--panel-text); text-decoration: none; }
+.nd-mark-neo { display: inline-flex; align-items: baseline; font: 600 1.45rem/1 var(--font-display); letter-spacing: 0.01em; color: var(--panel-text); }
+.nd-mark-sq { display: inline-block; width: 0.42em; height: 0.42em; margin-left: 0.12em; background: var(--teal); }
+.nd-mark-by { font: 500 0.68rem/1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--panel-muted); }
+.nd-mark-sub { font: 500 0.95rem/1 var(--font-display); color: var(--panel-muted); margin-left: 0.2rem; }
+.nd-nav { display: flex; align-items: center; gap: 0.1rem; flex-wrap: wrap; }
+.nd-nav a { padding: 0.45rem 0.6rem; border-radius: var(--radius-sm); font: 500 0.87rem/1.4 var(--font-body); color: var(--panel-muted); text-decoration: none; }
+.nd-nav a:hover { background: rgba(255, 255, 255, 0.1); color: var(--panel-text); }
+.nd-nav a[aria-current="page"] { color: var(--panel-text); box-shadow: inset 0 -2px 0 var(--teal); }
+.nd-nav a.nd-nav-cta { margin-left: 0.35rem; background: var(--teal); color: var(--on-teal); font-weight: 600; border-radius: var(--radius-pill); padding: 0.45rem 0.95rem; }
+.nd-nav a.nd-nav-cta:hover { background: var(--teal-hover); color: var(--on-teal); }
+.nd-header a:focus-visible, .nd-footer a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: var(--radius-xs); }
+
+/* Where you are: the unit and lesson, under the header on lesson pages */
+.neo-crumbbar { background: var(--surface); border-bottom: 1px solid var(--line); font-family: var(--font-body); }
+.neo-crumbbar-in { max-width: var(--wrap); margin: 0 auto; padding: 0.55rem var(--gutter); display: flex; gap: 0.6rem; align-items: baseline; flex-wrap: wrap; font-size: 0.9rem; color: var(--text); }
+.neo-crumbbar a { color: var(--link); text-decoration: none; font-weight: 600; }
+.neo-crumbbar a:hover { text-decoration: underline; }
+.neo-crumbbar .neo-eyebrow { font: 600 0.78rem/1.6 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--link); }
+.neo-crumbbar strong { color: var(--heading); font-weight: 600; }
+
+/* ---------- SiteFooter ---------- */
+.nd-footer { padding: var(--space-6) var(--gutter); background: var(--panel); color: var(--panel-muted); font: 400 0.9rem/1.6 var(--font-body); margin-top: var(--space-7); }
+.nd-footer-in { display: grid; gap: var(--space-4); max-width: var(--wrap); margin: 0 auto; }
+.nd-footer-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0; padding: 0; list-style: none; }
+.nd-footer a { color: var(--panel-text); text-underline-offset: 3px; }
+.nd-footer .neo-footer-site { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); align-items: baseline; padding-bottom: var(--space-4); border-bottom: 1px solid rgba(255,255,255,0.14); }
+.nd-footer .neo-footer-site b { font: 600 1.1rem/1 var(--font-display); color: var(--panel-text); }
+.nd-provider { max-width: 62rem; margin: 0; line-height: 1.6; }
+.nd-provider b { color: var(--panel-text); font-weight: 600; }
+
+/* ---------- The lesson shell (the shared layout of every lesson) ---------- */
+body.neo-skin { background: var(--bg); color: var(--text); font-family: var(--font-body); }
+body.neo-skin .neo { background: var(--surface); color: var(--text); font-family: var(--font-body); border: 1px solid var(--line); border-radius: var(--radius); margin-top: var(--space-5); margin-bottom: var(--space-5); }
+body.neo-skin .neo h1 { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.01em; color: var(--heading); }
+body.neo-skin .neo h2, body.neo-skin .neo h3 { font-family: var(--font-display); font-weight: 500; color: var(--heading); }
+body.neo-skin .neo a { color: var(--link); }
+body.neo-skin .neo a.guidebtn, body.neo-skin .neo button.guidebtn { color: var(--panel-text); text-decoration: none; }
+body.neo-skin .neo a.scratchbtn, body.neo-skin .neo button.scratchbtn { color: var(--on-teal); text-decoration: none; }
+body.neo-skin .info { background: var(--surface-2); border: 1px solid var(--line); border-left: 5px solid var(--teal); border-radius: var(--radius-sm); }
+body.neo-skin .guides { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+body.neo-skin .guides h2, body.neo-skin .guides h3 { font-family: var(--font-display); }
+body.neo-skin .guidebtn { background: var(--panel); color: var(--panel-text); border: none; border-radius: var(--radius-pill); padding: 0.55rem 1rem; font-family: var(--font-body); }
+body.neo-skin .guidebtn:hover { background: var(--panel-soft); }
+body.neo-skin .scratchbtn { background: var(--teal); color: var(--on-teal); border: none; border-radius: var(--radius-pill); padding: 0.55rem 1rem; font-family: var(--font-body); }
+body.neo-skin .scratchbtn:hover { background: var(--teal-hover); }
+/* Cornerstone panels: each in its Cornerstone's colour, always with its name (the summary). Tagged by name, not by class. */
+body.neo-skin details[data-cs] { background: var(--surface-2); border: 1px solid var(--line); border-left: 6px solid var(--cs, var(--teal)); border-radius: var(--radius-sm); }
+body.neo-skin details[data-cs] > summary { font-family: var(--font-display); font-weight: 600; color: var(--heading); }
+body.neo-skin details[data-cs="connection"] { --cs: var(--cs-connection); }
+body.neo-skin details[data-cs="movement"]   { --cs: var(--cs-movement); }
+body.neo-skin details[data-cs="reflection"] { --cs: var(--cs-reflection); }
+body.neo-skin details[data-cs="creativity"] { --cs: var(--cs-creativity); }
+body.neo-skin details[data-cs="rest"]       { --cs: var(--cs-rest); }
+body.neo-skin details[data-cs="nutrition"]  { --cs: var(--cs-nutrition); }
+body.neo-skin details[data-cs="final"]      { --cs: var(--panel); }
+body.neo-skin .practice { font-family: var(--font-body); background: var(--surface); }
+body.neo-skin .practice h1, body.neo-skin .practice h2 { font-family: var(--font-display); color: var(--heading); font-weight: 500; }
+body.neo-skin .neo-practice-cta { background: var(--surface-2) !important; border: 1px solid var(--line) !important; border-left: 5px solid var(--teal) !important; border-radius: var(--radius-sm) !important; }
+body.neo-skin .neo-practice-cta button, body.neo-skin .neo-practice-cta a { background: var(--teal) !important; color: var(--on-teal) !important; border: none !important; border-radius: var(--radius-pill) !important; font-family: var(--font-body) !important; }
+body.neo-skin .neo summary:focus-visible, body.neo-skin .neo button:focus-visible, body.neo-skin .neo input:focus-visible, body.neo-skin .neo a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+/* The calculator, in the system's colours */
+body.neo-skin #neoCalcToggle { background: var(--panel); color: var(--panel-text); font-family: var(--font-body); }
+body.neo-skin #neoCalcPanel { background: var(--surface); border-color: var(--line-control); font-family: var(--font-body); }
+body.neo-skin .neoCalcHead b { color: var(--heading); }
+body.neo-skin .neoCalcDeg { background: var(--panel); }
+body.neo-skin .neoCalcGrid button.eq { background: var(--teal); color: var(--on-teal); }
+body.neo-skin .neoCalcGrid button.fn { background: var(--teal-tint); border-color: var(--line-control); }
+body.neo-skin #neoCalcResult { color: var(--ok-ink); }
+
+@media print { .nd-header .nd-nav, .neo-crumbbar { display: none; } }
+@media (max-width: 700px) { .nd-nav a { padding: 0.4rem 0.45rem; font-size: 0.82rem; } }
