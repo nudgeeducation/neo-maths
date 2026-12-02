@@ -5,30 +5,21 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --teal-deep:   #1A2E3B;
-  --teal-mid:    #1F8E7F;
-  --teal-light:  #2AB3A0;
-  --cream:       #F7F7F5;
-  --ink:         #2D3436;
-  --muted:       #6B7B8D;
-  --border:      #E8ECEF;
-  --card-bg:     rgba(255,255,255,0.82);
-  --radius:      16px;
-  --transition:  0.35s cubic-bezier(0.4, 0, 0.2, 1);
-
-  /* Six Cornerstones accents */
-  --cs-connection: #2AB3A0;
-  --cs-movement:   #e8923a;
-  --cs-creativity: #8b6bc4;
-  --cs-reflection: #5a9fd4;
-  --cs-rest:       #5a7a5a;
-  --cs-nutrition:  #d4a017;
+  /* Mapped onto the Nudge Design System tokens (tokens.css, linked first), so the identity has one source. */
+  --teal-deep:   var(--heading);
+  --teal-mid:    var(--link);
+  --teal-light:  var(--teal);
+  --cream:       var(--bg);
+  --ink:         var(--text);
+  --border:      var(--line);
+  --card-bg:     var(--surface-2);
+  --transition:  0.25s ease;
 }
 
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-body);
   background-color: var(--cream);
   color: var(--ink);
   min-height: 100vh;
@@ -36,6 +27,7 @@ body {
 }
 
 body::before {
+  display: none;
   content: '';
   position: fixed;
   inset: 0;
@@ -46,44 +38,47 @@ body::before {
   z-index: 0;
 }
 
-header.site { position: relative; z-index: 10; padding: 3rem 2rem 1.5rem; text-align: center; }
+header.site { position: relative; z-index: 10; padding: 3.5rem 2rem 2.5rem; text-align: center; background: var(--panel); color: var(--panel-text); margin-bottom: 2.5rem; }
+header.site nav.crumbs { margin-bottom: 0; }
+header.site nav.crumbs a { color: var(--panel-text); }
 
 .wordmark {
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--teal-mid);
+  color: var(--teal);
   margin-bottom: 1.5rem;
 }
 .wordmark a { color: inherit; text-decoration: none; }
 
 h1.display {
-  font-family: 'Fraunces', serif;
-  font-size: clamp(2.4rem, 6vw, 4.2rem);
-  font-weight: 300;
-  line-height: 1.1;
-  color: var(--teal-deep);
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--panel-text);
 }
 h1.display em { font-style: italic; color: var(--teal-light); }
 
 .tagline {
   margin: 1rem auto 1.5rem;
-  font-family: 'Fraunces', serif;
-  font-size: clamp(1rem, 2.5vw, 1.3rem);
-  font-weight: 300;
-  font-style: italic;
-  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--panel-muted);
   max-width: 560px;
 }
 
 .divider {
   width: 60px; height: 2px;
-  background: linear-gradient(90deg, var(--teal-deep), var(--teal-light));
+  background: var(--teal);
   margin: 1.5rem auto; border-radius: 2px;
 }
 
-main { position: relative; z-index: 5; max-width: 1080px; margin: 0 auto; padding: 1rem 2rem 4rem; }
+main { position: relative; z-index: 5; max-width: var(--wrap); margin: 0 auto; padding: 1rem 2rem 4rem; }
 
 nav.crumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 2rem; }
 nav.crumbs a { color: var(--teal-mid); text-decoration: none; }
@@ -92,8 +87,8 @@ nav.crumbs a:hover { text-decoration: underline; }
 section.unit { margin-bottom: 3rem; }
 
 h2.unit-title {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
+  font-family: var(--font-display);
+  font-weight: 500;
   font-size: 1.6rem;
   color: var(--teal-deep);
   margin-bottom: 0.35rem;
@@ -104,9 +99,8 @@ h2.unit-title {
 
 .lesson-card {
   background: var(--card-bg);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255,255,255,0.6);
-  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
   padding: 1.25rem 1.4rem;
   text-decoration: none;
   color: var(--ink);
@@ -116,9 +110,10 @@ h2.unit-title {
   transition: transform var(--transition), box-shadow var(--transition);
   border-left: 4px solid var(--teal-light);
 }
-.lesson-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(26,46,59,0.12); }
+.lesson-card:hover { border-color: var(--line-control); box-shadow: var(--shadow); }
+.lesson-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .lesson-card .num { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-.lesson-card .name { font-family: 'Fraunces', serif; font-size: 1.12rem; font-weight: 500; line-height: 1.3; color: var(--teal-deep); }
+.lesson-card .name { font-family: var(--font-display); font-size: 1.12rem; font-weight: 500; line-height: 1.3; color: var(--teal-deep); }
 .lesson-card .badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.25rem; }
 
 .badge {
@@ -133,7 +128,8 @@ h2.unit-title {
 .badge.cs-rest       { background: rgba(90,122,90,0.16);  color: #3f5a3f; }
 .badge.cs-nutrition  { background: rgba(212,160,23,0.16); color: #8a6a0d; }
 
-.progress-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--border); flex-shrink: 0; }
+.progress-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--line-control); flex-shrink: 0; opacity: .5; }
+.progress-dot.started, .progress-dot.complete { opacity: 1; }
 .progress-dot.started  { background: #d4a017; }
 .progress-dot.complete { background: var(--teal-light); }
 .card-top { display: flex; justify-content: space-between; align-items: center; }
@@ -147,7 +143,7 @@ footer.site {
   font-size: 0.8rem; color: var(--muted);
   border-top: 1px solid var(--border);
 }
-footer.site .neo-mark { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--teal-deep); }
+footer.site .neo-mark { font-family: var(--font-display); font-size: 1.1rem; color: var(--teal-deep); }
 footer.site .neo-mark span { color: var(--teal-light); }
 
 @media (prefers-reduced-motion: reduce) {
