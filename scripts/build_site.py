@@ -365,7 +365,7 @@ CHROME_FOOTER = (
     '<li><a href="' + POLICIES + '">Policies</a></li>'
     '<li><a href="' + POLICIES + 'neo-only/neo-privacy-notice-learners">Privacy</a></li>'
     '<li><a href="' + POLICIES + '01-all-company/privacy-policy-web-users#cookie-policy">Cookie choices</a></li>'
-    '<li><a href="{rel}accessibility.html">Accessibility</a></li>'
+    '<li><a href="https://support.nudgeeducation.online/">Accessibility</a></li>'
     '</ul>'
     '<p class="nd-provider"><b>NEO</b> (Nudge Education Online) is provided by Nudge Education Ltd, company number 10192753, registered in England and Wales at Sirius House, Amethyst Road, Newcastle Business Park, Newcastle upon Tyne NE4 7YL.</p>'
     '</div></footer>'
